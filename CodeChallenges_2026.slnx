@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/LeetCode/" />
+  <Folder Name="/LeetCode/Two Sum/">
+    <File Path="TwoSum_1.cs" />
+    <File Path="TwoSum_2.cs" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="GlobalUsing.cs" />
+  </Folder>
+</Solution>
